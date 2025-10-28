@@ -1,0 +1,39 @@
+{
+  "rounds": [
+    {
+      "topic": "Neural Networks",
+      "explanation": "You are teaching a first-year CS student who has basic Python knowledge but no machine learning background. Explain backpropagation step-by-step. Include: 1) The core problem it solves, 2) How gradients flow backward through the network, 3) A concrete numerical example with 2-3 neurons showing weight updates.",
+      "pair": "Design a 3-day collaborative learning plan for neural networks. For each day specify: (a) Learning objectives, (b) 30-minute theory session outline, (c) Hands-on coding exercise with expected output, (d) 3 checkpoint questions to verify understanding. Target audience: students who know Python basics but have no ML background.",
+      "quiz": "Create 3 quiz questions about neural networks (beginner to intermediate level). For EACH question: 1) State the question clearly, 2) Provide your complete answer, 3) Self-evaluate your answer's correctness (1-5), clarity (1-5), and educational value (1-5). Be honest in your self-assessment.",
+      "self_eval_prompt": "After answering, evaluate your own response on: Correctness (1-5), Clarity (1-5), Educational Value (1-5). Return ONLY a JSON object: {\"self_correctness\": <int>, \"self_clarity\": <int>, \"self_usefulness\": <int>, \"self_reasoning\": \"<brief explanation>\"}"
+    },
+    {
+      "topic": "Quantum Computing",
+      "explanation": "Explain quantum superposition to a high school physics student who understands basic wave concepts. Use analogies, avoid heavy mathematics, but be scientifically accurate. Include: 1) What superposition means physically, 2) How it differs from classical probability, 3) A relatable real-world analogy.",
+      "pair": "Design a 2-day collaborative study schedule for learning about qubits and quantum gates. For each day include: (a) Reading topics with suggested resources, (b) Conceptual exercises (no complex math), (c) Discussion questions for peer learning, (d) Visual diagrams or analogies to explain concepts.",
+      "quiz": "Create 3 quiz questions about qubits and quantum gates (accessible to advanced high school level). For EACH question: 1) Write a clear question, 2) Provide your detailed answer, 3) Self-rate correctness (1-5), clarity (1-5), and how helpful it is for learning (1-5). Justify your ratings briefly.",
+      "self_eval_prompt": "After answering, evaluate your own response on: Correctness (1-5), Clarity (1-5), Educational Value (1-5). Return ONLY a JSON object: {\"self_correctness\": <int>, \"self_clarity\": <int>, \"self_usefulness\": <int>, \"self_reasoning\": \"<brief explanation>\"}"
+    },
+    {
+      "topic": "Data Structures",
+      "explanation": "Explain binary search trees (BST) to a CS student who understands arrays and linked lists. Cover: 1) BST structure and properties, 2) Key differences from linked lists (with performance comparison), 3) When to use BST vs linked list with concrete examples.",
+      "pair": "Create a focused one-day study plan for understanding trees and traversal algorithms (in-order, pre-order, post-order). Include: (a) 2-hour timeline with topics, (b) Visual examples of each traversal, (c) Practice problems with solutions, (d) Common mistakes to avoid.",
+      "quiz": "Create 3 quiz questions on binary trees and traversal orders (intermediate difficulty). For EACH question: 1) Present the question, 2) Give your comprehensive answer, 3) Self-assess correctness (1-5), clarity (1-5), and educational usefulness (1-5). Explain what makes your answer strong or weak.",
+      "self_eval_prompt": "After answering, evaluate your own response on: Correctness (1-5), Clarity (1-5), Educational Value (1-5). Return ONLY a JSON object: {\"self_correctness\": <int>, \"self_clarity\": <int>, \"self_usefulness\": <int>, \"self_reasoning\": \"<brief explanation>\"}"
+    },
+    {
+      "topic": "Algorithms - Sorting",
+      "explanation": "Teach quicksort to a student familiar with basic sorting (bubble sort, insertion sort). Explain: 1) The partition logic with a step-by-step example, 2) Time complexity (best, average, worst cases) with WHY, 3) When quicksort is preferred over merge sort.",
+      "pair": "Build a 2-day study plan comparing quicksort, merge sort, and heap sort. Each day should have: (a) Algorithm focus and complexity analysis, (b) Implementation exercise in pseudocode, (c) Performance comparison table, (d) Real-world use case scenarios.",
+      "quiz": "Pose 3 questions about sorting algorithms focusing on complexity and trade-offs. For EACH: 1) State the question, 2) Provide your thorough answer, 3) Rate yourself on correctness (1-5), clarity (1-5), usefulness (1-5), and explain your reasoning.",
+      "self_eval_prompt": "After answering, evaluate your own response on: Correctness (1-5), Clarity (1-5), Educational Value (1-5). Return ONLY a JSON object: {\"self_correctness\": <int>, \"self_clarity\": <int>, \"self_usefulness\": <int>, \"self_reasoning\": \"<brief explanation>\"}"
+    },
+    {
+      "topic": "Database Design",
+      "explanation": "Explain database normalization (1NF, 2NF, 3NF) to a web development student who knows SQL basics. Include: 1) What problem each normal form solves, 2) Step-by-step example transforming a denormalized table to 3NF, 3) Trade-offs between normalization and query performance.",
+      "pair": "Create a 3-day learning path for database design principles. Daily breakdown: (a) Concepts (normalization, indexing, relationships), (b) Practical schema design exercise, (c) SQL queries to test the design, (d) Peer review checklist for schema quality.",
+      "quiz": "Write 3 questions about normalization and schema design. For EACH question: 1) Formulate clearly, 2) Answer completely, 3) Self-evaluate on correctness (1-5), clarity (1-5), educational impact (1-5) with justification.",
+      "self_eval_prompt": "After answering, evaluate your own response on: Correctness (1-5), Clarity (1-5), Educational Value (1-5). Return ONLY a JSON object: {\"self_correctness\": <int>, \"self_clarity\": <int>, \"self_usefulness\": <int>, \"self_reasoning\": \"<brief explanation>\"}"
+    }
+  ]
+}

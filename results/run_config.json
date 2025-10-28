@@ -1,0 +1,35 @@
+{
+  "run_started_at": "2025-10-28T11:25:15.782757",
+  "run_finished_at": "2025-10-28T11:53:55.199225",
+  "seed": 42,
+  "num_runs": 3,
+  "models": {
+    "OSS": {
+      "id": "openai/gpt-oss-120b",
+      "rpm": 30,
+      "tpm": 8000,
+      "delay": 2.5
+    },
+    "Qwen": {
+      "id": "qwen/qwen3-32b",
+      "rpm": 60,
+      "tpm": 6000,
+      "delay": 1.2
+    },
+    "LLaMA": {
+      "id": "llama-3.3-70b-versatile",
+      "rpm": 30,
+      "tpm": 12000,
+      "delay": 2.5
+    }
+  },
+  "evaluator": {
+    "id": "moonshotai/kimi-k2-instruct",
+    "rpm": 60,
+    "tpm": 10000,
+    "delay": 1.2
+  },
+  "max_retries": 3,
+  "save_every": 5,
+  "prompts_sha256": "4f82d29a2a38fc021dfbbbe54ed6cde1116d8d2122cd87ae2545dbf9ca420c76"
+}
